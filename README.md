@@ -22,7 +22,7 @@
 
 ```typescript
 const leandro = {
-  cargo:     "Engenheiro de Software Júnior @ Aceleraí",
+  cargo:     "Engenheiro de Software",
   formacao:  [
     "Análise e Desenvolvimento de Sistemas — Senac (conclusão em 06/2027)",
     "Técnico em Internet das Coisas — Senac (concluído em 12/2024)",
