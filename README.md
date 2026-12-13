@@ -10,7 +10,7 @@
 <br/>
 
 <a href="https://linkedin.com/in/leandro-sato123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:lecosato05@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:satoleandro77@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/📍_São_Paulo-SP-1B3A6B?style=for-the-badge" alt="São Paulo - SP"/>
 <img src="https://komarev.com/ghpvc/?username=LeandroSato&style=for-the-badge&color=4A8FE8&label=VISITAS" alt="Visitas ao perfil"/>
 
