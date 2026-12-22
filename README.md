@@ -9,6 +9,7 @@
 
 <br/>
 
+<a href="https://leandrosato.pages.dev"><img src="https://img.shields.io/badge/Portf%C3%B3lio-4A8FE8?style=for-the-badge&logo=astro&logoColor=white" alt="Portfólio"/></a>
 <a href="https://linkedin.com/in/leandro-sato123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:satoleandro77@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/📍_São_Paulo-SP-1B3A6B?style=for-the-badge" alt="São Paulo - SP"/>
