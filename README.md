@@ -12,7 +12,7 @@
 <a href="https://leandrosato.pages.dev"><img src="https://img.shields.io/badge/Portf%C3%B3lio-4A8FE8?style=for-the-badge&logo=astro&logoColor=white" alt="Portfólio"/></a>
 <a href="https://linkedin.com/in/leandro-sato123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBzdHJva2U9IiNmZmYiIGZpbGw9IiNmZmYiIHN0cm9rZS13aWR0aD0iMCIgdmlld0JveD0iMCAwIDQ0OCA1MTIiIGhlaWdodD0iMWVtIiB3aWR0aD0iMWVtIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik00MTYgMzJIMzEuOUMxNC4zIDMyIDAgNDYuNSAwIDY0LjN2MzgzLjRDMCA0NjUuNSAxNC4zIDQ4MCAzMS45IDQ4MEg0MTZjMTcuNiAwIDMyLTE0LjUgMzItMzIuM1Y2NC4zYzAtMTcuOC0xNC40LTMyLjMtMzItMzIuM3pNMTM1LjQgNDE2SDY5VjIwMi4yaDY2LjVWNDE2em0tMzMuMi0yNDNjLTIxLjMgMC0zOC41LTE3LjMtMzguNS0zOC41UzgwLjkgOTYgMTAyLjIgOTZjMjEuMiAwIDM4LjUgMTcuMyAzOC41IDM4LjUgMCAyMS4zLTE3LjIgMzguNS0zOC41IDM4LjV6bTI4Mi4xIDI0M2gtNjYuNFYzMTJjMC0yNC44LS41LTU2LjctMzQuNS01Ni43LTM0LjYgMC0zOS45IDI3LTM5LjkgNTQuOVY0MTZoLTY2LjRWMjAyLjJoNjMuN3YyOS4yaC45YzguOS0xNi44IDMwLjYtMzQuNSA2Mi45LTM0LjUgNjcuMiAwIDc5LjcgNDQuMyA3OS43IDEwMS45VjQxNnoiPjwvcGF0aD48L3N2Zz4%3D" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/l.sato_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:satoleandro77@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:satoleandro77@gmail.com"><img src="https://img.shields.io/badge/satoleandro77%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: satoleandro77@gmail.com"/></a>
 <img src="https://img.shields.io/badge/%F0%9F%93%8D_S%C3%A3o_Paulo-SP-1B3A6B?style=for-the-badge" alt="São Paulo - SP"/>
 <img src="https://komarev.com/ghpvc/?username=LeandroSato&style=for-the-badge&color=4A8FE8&label=VISITAS" alt="Visitas ao perfil"/>
 
@@ -25,10 +25,6 @@
 ```typescript
 const leandro = {
   cargo:     "Engenheiro de Software",
-  formacao:  [
-    "Análise e Desenvolvimento de Sistemas — Senac (conclusão em 06/2027)",
-    "Técnico em Internet das Coisas — Senac (concluído em 12/2024)",
-  ],
   stack:     ["Next.js", "React", "TypeScript", "Tailwind", "Supabase", "PostgreSQL"],
   atuacao:   ["Front-end", "Back-end", "DevOps", "QA", "Agentes de IA"],
   portfolio: "https://leandrosato.pages.dev",
@@ -38,14 +34,30 @@ const leandro = {
 
 Desenvolvo sistemas web e faço as peças conversarem: telas, APIs, banco de dados e IA. Gosto de entender o problema antes de abrir o editor: defino o que precisa funcionar, testo cada parte e entrego código que outra pessoa consegue ler e manter.
 
-Na **Aceleraí** (set a dez de 2026), desenvolvi aplicações web e dashboards para clientes, do banco de dados ao deploy.
+---
 
-- ⚛️ **Full Stack:** interfaces em Next.js, React e Tailwind; dados e autenticação com Supabase e PostgreSQL
-- ☁️ **DevOps:** deploy e operação em Vercel e Cloudflare (DNS e rede), com fluxo de trabalho em Git/GitHub
-- 🧪 **Qualidade:** testes automatizados, incluindo E2E com Playwright, antes de cada deploy
-- 🤖 **IA no desenvolvimento:** Claude Code, Codex, Cursor, OpenCode e OpenRouter, sempre com especificação prévia e revisão do código gerado
-- 🛰️ **Agentes autônomos:** criei bots de IA que rodam na nuvem para apoiar atendimento, produção, curadoria e jurídico
-- 🛡️ **Cibersegurança:** bootcamp Santander/DIO concluído e laboratórios práticos de ataque e defesa
+## 💼 Experiência
+
+### Engenheiro de Software Júnior · Aceleraí
+
+`set 2026 – dez 2026` · São Paulo, SP · presencial
+
+Desenvolvimento de aplicações web e dashboards para clientes da agência, do banco de dados ao deploy.
+
+- ⚛️ **Front-end e back-end:** interfaces em Next.js, React, TypeScript e Tailwind; modelagem de dados e autenticação com Supabase e PostgreSQL
+- ☁️ **DevOps e infraestrutura:** deploy e operação em Vercel e Cloudflare (DNS e rede), com fluxo de trabalho em Git/GitHub
+- 🧪 **Qualidade e testes:** testes automatizados, incluindo E2E com Playwright, para validar os fluxos críticos antes do deploy
+- 🤖 **IA no desenvolvimento:** Claude Code, Codex, Cursor, OpenCode e OpenRouter, com especificação prévia e revisão do código gerado
+- 🛰️ **Agentes de IA:** bots autônomos com Grok, rodando na nuvem, para uma plataforma de atendimento, produção, curadoria e jurídico
+
+---
+
+## 🎓 Formação Acadêmica
+
+| Curso | Instituição | Período |
+|---|---|:-:|
+| 🎓 **Análise e Desenvolvimento de Sistemas** (faculdade) | Senac São Paulo | jan 2025 – jun 2027 (cursando) |
+| 📡 **Internet das Coisas** (ensino médio técnico) | Senac São Paulo | jan 2023 – dez 2024 |
 
 ---
 
