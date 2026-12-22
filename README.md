@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1321,50:1B3A6B,100:4A8FE8&height=200&section=header&text=Leandro%20Sato&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Engenheiro%20de%20Software&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Leandro Sato — Engenheiro de Software"/>
 
 <a href="https://github.com/LeandroSato">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=4A8FE8&center=true&vCenter=true&width=620&lines=Full+Stack+%C2%B7+DevOps+%C2%B7+QA+%C2%B7+IA;Next.js+%7C+React+%7C+TypeScript+%7C+Supabase;Criando+agentes+aut%C3%B4nomos+de+IA+%F0%9F%A4%96;Estudando+Ciberseguran%C3%A7a+%F0%9F%9B%A1%EF%B8%8F" alt="Full Stack · DevOps · QA · IA"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=4A8FE8&center=true&vCenter=true&width=620&lines=Full+Stack+%C2%B7+DevOps+%C2%B7+QA+%C2%B7+IA;Next.js+%7C+React+%7C+TypeScript+%7C+Supabase;Criando+agentes+aut%C3%B4nomos+de+IA+%F0%9F%A4%96" alt="Full Stack · DevOps · QA · IA"/>
 </a>
 
 <br/>
