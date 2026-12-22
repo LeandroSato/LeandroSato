@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1321,50:1B3A6B,100:4A8FE8&height=200&section=header&text=Leandro%20Sato&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Engenheiro%20de%20Software&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Leandro Sato — Engenheiro de Software"/>
 
 <a href="https://github.com/LeandroSato">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=4A8FE8&center=true&vCenter=true&width=620&lines=Full+Stack+%C2%B7+DevOps+%C2%B7+QA+%C2%B7+IA;Next.js+%7C+React+%7C+TypeScript+%7C+Supabase;Criando+agentes+aut%C3%B4nomos+de+IA+%F0%9F%A4%96;Estudando+Ciberseguran%C3%A7a+%F0%9F%9B%A1%EF%B8%8F" alt="Full Stack · DevOps · QA · IA"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=4A8FE8&center=true&vCenter=true&width=620&lines=Full+Stack+%C2%B7+DevOps+%C2%B7+QA+%C2%B7+IA;Next.js+%7C+React+%7C+TypeScript+%7C+Supabase;Criando+agentes+aut%C3%B4nomos+de+IA+%F0%9F%A4%96" alt="Full Stack · DevOps · QA · IA"/>
 </a>
 
 <br/>
@@ -12,7 +12,7 @@
 <a href="https://leandrosato.pages.dev"><img src="https://img.shields.io/badge/Portf%C3%B3lio-4A8FE8?style=for-the-badge&logo=astro&logoColor=white" alt="Portfólio"/></a>
 <a href="https://linkedin.com/in/leandro-sato123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBzdHJva2U9IiNmZmYiIGZpbGw9IiNmZmYiIHN0cm9rZS13aWR0aD0iMCIgdmlld0JveD0iMCAwIDQ0OCA1MTIiIGhlaWdodD0iMWVtIiB3aWR0aD0iMWVtIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik00MTYgMzJIMzEuOUMxNC4zIDMyIDAgNDYuNSAwIDY0LjN2MzgzLjRDMCA0NjUuNSAxNC4zIDQ4MCAzMS45IDQ4MEg0MTZjMTcuNiAwIDMyLTE0LjUgMzItMzIuM1Y2NC4zYzAtMTcuOC0xNC40LTMyLjMtMzItMzIuM3pNMTM1LjQgNDE2SDY5VjIwMi4yaDY2LjVWNDE2em0tMzMuMi0yNDNjLTIxLjMgMC0zOC41LTE3LjMtMzguNS0zOC41UzgwLjkgOTYgMTAyLjIgOTZjMjEuMiAwIDM4LjUgMTcuMyAzOC41IDM4LjUgMCAyMS4zLTE3LjIgMzguNS0zOC41IDM4LjV6bTI4Mi4xIDI0M2gtNjYuNFYzMTJjMC0yNC44LS41LTU2LjctMzQuNS01Ni43LTM0LjYgMC0zOS45IDI3LTM5LjkgNTQuOVY0MTZoLTY2LjRWMjAyLjJoNjMuN3YyOS4yaC45YzguOS0xNi44IDMwLjYtMzQuNSA2Mi45LTM0LjUgNjcuMiAwIDc5LjcgNDQuMyA3OS43IDEwMS45VjQxNnoiPjwvcGF0aD48L3N2Zz4%3D" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/l.sato_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:satoleandro77@gmail.com"><img src="https://img.shields.io/badge/satoleandro77%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: satoleandro77@gmail.com"/></a>
+<a href="mailto:satoleandro77@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 <img src="https://img.shields.io/badge/%F0%9F%93%8D_S%C3%A3o_Paulo-SP-1B3A6B?style=for-the-badge" alt="São Paulo - SP"/>
 <img src="https://komarev.com/ghpvc/?username=LeandroSato&style=for-the-badge&color=4A8FE8&label=VISITAS" alt="Visitas ao perfil"/>
 
